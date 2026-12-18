@@ -1,8 +1,19 @@
 # 💰 Smart Expense Tracker
+### Personal Finance & Inventory Management System
 
-A web-based expense tracking application built with Python and Flask to manage expenses, scan receipts using OCR, organize inventory, and review spending information.
+A web-based expense tracking application built using **Python and Flask** to manage expenses, scan receipts using OCR, organize inventory, and review spending information.
 
-## 🚀 Features
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask" alt="Flask">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/OCR-Tesseract-16A085?style=for-the-badge" alt="Tesseract OCR">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+</p>
+
+---
+
+## ✨ Features
 
 | Feature | Description |
 |---|---|
@@ -13,14 +24,29 @@ A web-based expense tracking application built with Python and Flask to manage e
 | 📦 Inventory Management | Manage inventory items and quantities |
 | 📈 Spending Insights | Review spending-related summaries |
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
-- **Frontend** — HTML, CSS, JavaScript, Bootstrap (if used)
-- **Backend** — Python, Flask
-- **Image Processing** — OpenCV, Pillow
-- **OCR** — Pytesseract, Tesseract OCR
-- **Data Storage** — JSON files
-- **Dependencies** — Python packages listed in `requirements.txt`
+| Layer | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript, Bootstrap (if used) |
+| Backend | Python, Flask |
+| Image Processing | OpenCV, Pillow |
+| OCR | Pytesseract, Tesseract OCR |
+| Data Storage | JSON files |
+
+## 🏗️ Application Workflow
+
+```mermaid
+flowchart TD
+    A[User Login] --> B[Dashboard]
+    B --> C[Expense Management]
+    B --> D[Receipt Scanning]
+    B --> E[Inventory Management]
+    D --> F[OCR Text Extraction]
+    F --> C
+    C --> G[Spending Insights]
+    E --> G
+```
 
 ## 📁 Project Structure
 
@@ -46,16 +72,23 @@ smart-expense-tracker/
 └── README.md
 ```
 
-## ⚙️ Setup Instructions
+## 🚀 Installation and Setup
 
-### 1. Clone the repository
+### Prerequisites
+
+- Python 3.10+
+- Git
+- Tesseract OCR engine
+- Web browser
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/VaishnaviSuresh57/smart-expense-tracker.git
 cd smart-expense-tracker
 ```
 
-### 2. Create a virtual environment
+### 2. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
@@ -67,33 +100,35 @@ Activate it on Windows:
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configure the application
+### 4. Configure the Application
 
-Configure the required environment variables and local application data before starting the application. Do not commit secrets or personal receipt data to GitHub.
+Configure the required environment variables and local application data before starting the application.
+
+Do not commit secrets, environment files or personal receipt data to GitHub.
 
 ### 5. Install Tesseract OCR
 
-Install the Tesseract OCR engine separately if you want to use receipt text extraction. The `pytesseract` Python package alone does not install the OCR engine.
+Install the Tesseract OCR engine separately to enable receipt text extraction. The `pytesseract` Python package alone does not install the OCR engine.
 
-### 6. Run the application
+### 6. Run the Application
 
 ```bash
 python app.py
 ```
 
-### 7. Open in your browser
+### 7. Open in Browser
 
 ```text
 http://127.0.0.1:5000
 ```
 
-## 📸 Screenshots
+## 🖥️ Application Screenshots
 
 ### 🏠 Dashboard
 
@@ -124,8 +159,12 @@ Currently under development. Features and setup instructions may change as testi
 
 ## 👩‍💻 Developed By
 
-**Vaishnavi S.**
+**Vaishnavi S**
 
-Smart Expense Tracker — 2026
+[![GitHub](https://img.shields.io/badge/GitHub-VaishnaviSuresh57-181717?style=for-the-badge&logo=github)](https://github.com/VaishnaviSuresh57)
 
-GitHub: [VaishnaviSuresh57](https://github.com/VaishnaviSuresh57)
+---
+
+<p align="center">
+  <b>Track expenses. Manage inventory. Understand spending. 💚</b>
+</p>
